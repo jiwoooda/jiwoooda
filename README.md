@@ -14,7 +14,7 @@ CS @ Sookmyung Women's University (Feb 2027)
 | [Aplus / CUBE](https://github.com/aplussaekki/aplussaekki) | 4 · VLM pipeline design | PDF table extraction & exam question generation | 🥇 1st place, DACOS conference · multi-agent generate–verify–grade pipeline |
 | [FollowAlong (발맞춤)](https://balmatchum-web.vercel.app/) | 2 · Agent & voice interaction design | Hands-free real-time voice cooking guide | Context-grounded VAD input · deterministic 2-step recovery |
 
-<sub>Earlier: [svg-research](https://github.com/jiwoooda/svg-research) — re-implementations of SVG generative models</sub>
+<sub>Exploratory: SVG animation with video SDS — [failure analysis](https://jiwoooda.github.io/docs/svg_sds_research_note.pdf) · [svg-research](https://github.com/jiwoooda/svg-research)</sub>
 
 ### 🏆 Recognition
 - AI ROOKIE 2026 — finalist (top 100 of 720 teams)
